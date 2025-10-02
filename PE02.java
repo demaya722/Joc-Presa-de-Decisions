@@ -40,10 +40,10 @@ public class PE02 {
 
         // Descripció després d'entrar
         System.out.println("\nEstàs davant de lestació de servei... La porta grinyola quan sobre.");
-        System.out.print("A dins, tot està en silenci… excepte un lleu brunzit mecànic que ve del soterrani. Davant teu, hi ha dos camins:");
+        System.out.println("A dins, tot està en silenci… excepte un lleu brunzit mecànic que ve del soterrani. Davant teu, hi ha dos camins:");
         
         // ! Decició 2
-        System.out.println("\nDDecisió 1: Baixar al soterrani o explorar el taller? ");
+        System.out.println("\nDecisió 1: Baixar al soterrani o explorar el taller? ");
         System.out.println("1. Opció A: Baixar al soterrani");
         System.out.println("2. Opció B: Explorar el taller");
         System.out.print("Introdueix la teva opció (1 o 2): ");
@@ -52,16 +52,16 @@ public class PE02 {
         // Si baixa al soterrani (Opció A)
         if (baixaSoterrani == 1) {
             System.out.println("\nOpció A: Baixar al soterrani");
-            System.out.println("El soterrani és fosc i ple dengranatges rovellats. Al centre, hi ha una màquina estranya amb palanques, llums intermitents i un cartell que diu:");
+            System.out.println("\nEl soterrani és fosc i ple dengranatges rovellats. Al centre, hi ha una màquina estranya amb palanques, llums intermitents i un cartell que diu:");
             System.out.println("“Compte! Motor del Temps (No tocar).” ");
 
             // Si té el mapa al soterrani
             if (hasMapa) {
                 System.out.println("\nCom tens el mapa, podries llegir les instruccions del reves.");
-                System.out.println("Decisió 2: Activar la màquina o sortir corrents?");
+                System.out.println("\nDecisió 2: Activar la màquina o sortir corrents?");
                 System.out.println("1. Seguir les instruccions.");
                 System.out.println("2. Improvisar.");
-                System.out.print("Introdueix la teva opció (1 o 2): ");
+                System.out.print("\nIntrodueix la teva opció (1 o 2): ");
                 activarcioMaquina = scanner.nextInt();
 
                 if (activarcioMaquina == 1) {
@@ -86,10 +86,10 @@ public class PE02 {
             System.out.println("El taller és ple deines antigues i fotos de cotxes llegendaris. En una paret, hi ha un tauler amb tres claus penjades:");
 
             // CLAUS
-            System.out.println("\n====CLAUS====");
+            System.out.println("\n====================CLAUS====================");
             System.out.println("• Una clau daurada (brilla suaument)");
             System.out.println("• Una clau negra (amb marques de cremades)");
-            System.out.println("•	Una clau blava (coberta de pols)");
+            System.out.println("• Una clau blava (coberta de pols)");
             System.out.println("Introdueix la teva opció (1, 2 o 3): ");
             elecioClaus = scanner.nextInt();
 
