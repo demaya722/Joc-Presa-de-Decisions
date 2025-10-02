@@ -53,7 +53,7 @@ public class PE02 {
         if (baixaSoterrani == 1) {
             System.out.println("\nOpció A: Baixar al soterrani");
             System.out.println("\nEl soterrani és fosc i ple dengranatges rovellats. Al centre, hi ha una màquina estranya amb palanques, llums intermitents i un cartell que diu:");
-            System.out.println("“Compte! Motor del Temps (No tocar).” ");
+            System.out.println("Compte! Motor del Temps (No tocar). ");
 
             // Si té el mapa al soterrani
             if (hasMapa) {
@@ -95,12 +95,12 @@ public class PE02 {
 
             if (elecioClaus == 1) {
                 // Final mític
-                System.out.println("\nClau daurada");
+                System.out.println("\nClau daurada:");
                 System.out.println("Obre una porta secreta que porta a un garatge amb un cotxe fantasma que tensenya els secrets de la velocitat vertadera. Et converteixes en llegenda.");
                 System.out.println("Final mític");
                 
             } else if (elecioClaus == 2) {
-                System.out.println("\nClau negra");
+                System.out.println("\nClau negra:");
                 System.out.println("En tocar-la, el taller sincendia.");
                 
                 if (hasMapa) { //Final heroic
@@ -113,7 +113,7 @@ public class PE02 {
             }
 
             } else { //Final emotiu
-                System.out.println("\nClau blava");
+                System.out.println("\nClau blava:");
                 System.out.println("Obre una caixa amb una carta de Hudson Hornet. Et recorda que “la cursa no és només guanyar, és qui ets al final”. Tornes a casa amb el cor en pau. (Final emotiu)");
 
             }
