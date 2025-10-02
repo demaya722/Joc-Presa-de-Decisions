@@ -22,6 +22,16 @@ public class PE02 {
         System.out.print("Introdueix la teva opció (1 o 2): ");
         decisio0 = scanner.nextInt();
 
+        if (decisio0 == 1) {
+            hasMapa = true;
+            System.out.println("\nRecollir el mapa antic");
+        }
+            else {
+                System.out.println("\ngnorar-lo i entrar directament a l’estació.");
+            }
+    
+                
+
         
 
 
