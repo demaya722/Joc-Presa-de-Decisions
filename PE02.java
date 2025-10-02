@@ -9,6 +9,7 @@ public class PE02 {
         int recullMapa;
         int baixaSoterrani;
         int activarcioMaquina;
+        int elecioClaus;
 
         Scanner scanner = new Scanner(System.in);
 
@@ -78,6 +79,21 @@ public class PE02 {
                 System.out.println("\nCom que NO tens el mapa, toques una palanca a l’atzar.");
                 System.out.println("La màquina se sobrecarrega i et deixa atrapat en un bucle temporal. (Final tràgic)");
             }
+
+            // Explorar el taller (Opció B)
+        } else {
+            System.out.println("\nOpció B: Explorar el taller");
+            System.out.println("El taller és ple d’eines antigues i fotos de cotxes llegendaris. En una paret, hi ha un tauler amb tres claus penjades:");
+
+            // CLAUS
+            System.out.println("\n====CLAUS====");
+            System.out.println("• Una clau daurada (brilla suaument)");
+            System.out.println("• Una clau negra (amb marques de cremades)");
+            System.out.println("•	Una clau blava (coberta de pols)");
+            System.out.println("Introdueix la teva opció (1, 2 o 3): ");
+            elecioClaus = scanner.nextInt();
+
+            
 
         }
 
