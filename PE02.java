@@ -107,7 +107,10 @@ public class PE02 {
                 System.out.println("Si tens el mapa, pots fer-lo servir per apagar les flames (és resistent al foc). Escapes i salves l’estació.");
                 System.out.println("Final heroic");
 
-            } 
+            } else { //Final tràjic
+                System.out.println("Com que NO tens el mapa, quedes atrapat en el foc");
+                System.out.println("Final tràjic");
+            }
 
             }
 
