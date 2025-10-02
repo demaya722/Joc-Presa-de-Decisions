@@ -73,6 +73,10 @@ public class PE02 {
                     System.out.println("\nLa màquina explota, però et teletransporta a Radiator Springs sa i estalvi… encara que sense memòria del que ha passat. ");
                     System.out.println("Final confús però feliç");
                 }
+            } else {
+                // Si NO tens el mapa: Final tràgic
+                System.out.println("\nCom que NO tens el mapa, toques una palanca a l’atzar.");
+                System.out.println("La màquina se sobrecarrega i et deixa atrapat en un bucle temporal. (Final tràgic)");
             }
 
         }
