@@ -12,13 +12,16 @@ public class PE02 {
         int decisio2;
 
         //Introducció
-        System.out.print("=======\"La Trampa del Camí Oblidat\"=======");
+        System.out.print("\n=======\"La Trampa del Camí Oblidat\"=======");
         // Introducció a la història
-        System.out.println("En Rayo McQueen està fent una ruta d’entrenament per una carretera secundària del desert, lluny de Radiator Springs, quan de sobte **el seu GPS s’apaga**, el cel s’enfosqueix i una estranya boira vermella l’envolta. Quan frena, descobreix que el camí ha desaparegut… i en el seu lloc hi ha **una vella estació de servei abandonada**, coberta de cartells rovellats i pneumàtics trencats.");
-        System.out.println("Just al costat de l’entrada, hi ha un **mapa antic enrotllat** damunt d’un bidó d’oli.");
+        System.out.println("\nEn Rayo McQueen està fent una ruta dentrenament per una carretera secundària del desert,"); 
+        System.out.println("lluny de Radiator Springs, quan de sobte **el seu GPS sapaga, el cel senfosqueix i una estranya boira vermella lenvolta.");
+        System.out.println("Quan frena, descobreix que el camí ha desaparegut… i en el seu lloc hi ha una vella estació de servei abandonada, ");
+        System.out.println("coberta de cartells rovellats i pneumàtics trencats.");
+        System.out.println("Just al costat de lentrada, hi ha un **mapa antic enrotllat** damunt dun bidó doli.");
         System.out.println("\nDecisió 0: Què fas?");
         System.out.println("1. Recollir el mapa antic.");
-        System.out.println("2. Ignorar-lo i entrar directament a l’estació.");
+        System.out.println("2. Ignorar-lo i entrar directament a lestació.");
         System.out.print("Introdueix la teva opció (1 o 2): ");
         decisio0 = scanner.nextInt();
 
@@ -27,9 +30,32 @@ public class PE02 {
             System.out.println("\nRecollir el mapa antic");
         }
             else {
-                System.out.println("\ngnorar-lo i entrar directament a l’estació.");
+                System.out.println("\ngnorar-lo i entrar directament a lestació.");
             }
     
+        // Descripció després d'entrar
+        System.out.println("\nEstàs davant de lestació de servei... La porta grinyola quan sobre.");
+        System.out.print("A dins, tot està en silenci… excepte un lleu brunzit mecànic que ve del soterrani. Davant teu, hi ha dos camins:");
+
+        System.out.println("\nDDecisió 1: Baixar al soterrani o explorar el taller? ");
+        System.out.println("1. Opció A: Baixar al soterrani");
+        System.out.println("2. Opció B: Explorar el taller");
+        System.out.print("Introdueix la teva opció (1 o 2): ");
+        decisio1 = scanner.nextInt();
+
+        //Si baixa al soterrani (Opció A)
+        if (decisio1 == 1) {
+            System.out.println("\nOpció A: Baixar al soterrani");
+            System.out.println("El soterrani és fosc i ple dengranatges rovellats. Al centre, hi ha una màquina estranya amb palanques, llums intermitents i un cartell que diu:");
+            System.out.println("“Compte! Motor del Temps (No tocar).” ");
+
+            // Si té el mapa al soterrani
+            if (hasMapa == true) {
+                System.out.println("\nPots llegir les instruccions del reves.");
+            }
+            
+        }
+
                 
 
         
