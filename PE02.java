@@ -58,7 +58,11 @@ public class PE02 {
                 System.out.print("Introdueix la teva opció (1 o 2): ");
                 decisio2 = scanner.nextInt();
 
-                
+                if (decisio2 == 1) {
+                    //Final savi
+                    System.out.println("\nSeguir instruccions: La màquina t’envia 10 anys enrere, just el dia de la teva primera cursa. Aprens humilitat i tornes amb una nova perspectiva. ");
+                    
+                }
             }
             
         }
