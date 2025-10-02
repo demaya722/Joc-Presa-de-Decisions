@@ -66,7 +66,7 @@ public class PE02 {
 
                 if (activarcioMaquina == 1) {
                     // Final savi
-                    System.out.println("\nSeguir instruccions: La màquina t’envia 10 anys enrere, just el dia de la teva primera cursa. Aprens humilitat i tornes amb una nova perspectiva. ");
+                    System.out.println("\nSeguir instruccions: La màquina tenvia 10 anys enrere, just el dia de la teva primera cursa. Aprens humilitat i tornes amb una nova perspectiva. ");
                     System.out.println("Final savi");
 
                     //Final confús però feliç
@@ -76,14 +76,14 @@ public class PE02 {
                 }
             } else {
                 // Si NO tens el mapa: Final tràgic
-                System.out.println("\nCom que NO tens el mapa, toques una palanca a l’atzar.");
+                System.out.println("\nCom que NO tens el mapa, toques una palanca a latzar.");
                 System.out.println("La màquina se sobrecarrega i et deixa atrapat en un bucle temporal. (Final tràgic)");
             }
 
             // Explorar el taller (Opció B)
         } else {
             System.out.println("\nOpció B: Explorar el taller");
-            System.out.println("El taller és ple d’eines antigues i fotos de cotxes llegendaris. En una paret, hi ha un tauler amb tres claus penjades:");
+            System.out.println("El taller és ple deines antigues i fotos de cotxes llegendaris. En una paret, hi ha un tauler amb tres claus penjades:");
 
             // CLAUS
             System.out.println("\n====CLAUS====");
@@ -96,21 +96,25 @@ public class PE02 {
             if (elecioClaus == 1) {
                 // Final mític
                 System.out.println("\nClau daurada");
-                System.out.println("Obre una porta secreta que porta a un garatge amb un cotxe fantasma que t’ensenya els secrets de la velocitat vertadera. Et converteixes en llegenda.");
+                System.out.println("Obre una porta secreta que porta a un garatge amb un cotxe fantasma que tensenya els secrets de la velocitat vertadera. Et converteixes en llegenda.");
                 System.out.println("Final mític");
                 
-            } else if (hasMapa) {
+            } else if (elecioClaus == 2) {
                 System.out.println("\nClau negra");
-                System.out.println("En tocar-la, el taller s’incendia.");
+                System.out.println("En tocar-la, el taller sincendia.");
                 
                 if (hasMapa) { //Final heroic
                 System.out.println("Si tens el mapa, pots fer-lo servir per apagar les flames (és resistent al foc). Escapes i salves l’estació.");
                 System.out.println("Final heroic");
 
-            } else { //Final tràjic
+            }   else { //Final tràjic
                 System.out.println("Com que NO tens el mapa, quedes atrapat en el foc");
                 System.out.println("Final tràjic");
             }
+
+            } else { //Final emotiu
+                System.out.println("\nClau blava");
+                System.out.println("Obre una caixa amb una carta de Hudson Hornet. Et recorda que “la cursa no és només guanyar, és qui ets al final”. Tornes a casa amb el cor en pau. (Final emotiu)");
 
             }
 
