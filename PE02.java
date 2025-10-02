@@ -49,10 +49,7 @@ public class PE02 {
             System.out.println("El soterrani és fosc i ple dengranatges rovellats. Al centre, hi ha una màquina estranya amb palanques, llums intermitents i un cartell que diu:");
             System.out.println("“Compte! Motor del Temps (No tocar).” ");
 
-            // Si té el mapa al soterrani
-            if (hasMapa == true) {
-                System.out.println("\nPots llegir les instruccions del reves.");
-            }
+            
             
         }
 
