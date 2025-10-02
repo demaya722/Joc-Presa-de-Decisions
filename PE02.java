@@ -93,7 +93,12 @@ public class PE02 {
             System.out.println("Introdueix la teva opció (1, 2 o 3): ");
             elecioClaus = scanner.nextInt();
 
-            
+            if (elecioClaus == 1) {
+                // Final mític
+                System.out.println("\nClau daurada");
+                System.out.println("Obre una porta secreta que porta a un garatge amb un cotxe fantasma que t’ensenya els secrets de la velocitat vertadera. Et converteixes en llegenda.");
+                System.out.println("Final mític");
+            }
 
         }
 
