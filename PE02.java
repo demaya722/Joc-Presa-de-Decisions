@@ -98,6 +98,17 @@ public class PE02 {
                 System.out.println("\nClau daurada");
                 System.out.println("Obre una porta secreta que porta a un garatge amb un cotxe fantasma que t’ensenya els secrets de la velocitat vertadera. Et converteixes en llegenda.");
                 System.out.println("Final mític");
+                
+            } else if (hasMapa) {
+                System.out.println("\nClau negra");
+                System.out.println("En tocar-la, el taller s’incendia.");
+                
+                if (hasMapa) { //Final heroic
+                System.out.println("Si tens el mapa, pots fer-lo servir per apagar les flames (és resistent al foc). Escapes i salves l’estació.");
+                System.out.println("Final heroic");
+
+            } 
+
             }
 
         }
